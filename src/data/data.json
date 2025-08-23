@@ -1,0 +1,239 @@
+{
+  "hero": {
+    "name": "Ashish Kumar Vaish",
+    "title": "Software Engineer",
+    "subtitle": "Building digital experiences that matter",
+    "cta": [
+      {
+        "text": "View My Work",
+        "link": "projects",
+        "style": "primary"
+      },
+      {
+        "text": "Contact Me",
+        "link": "contact",
+        "style": "secondary"
+      }
+    ],
+    "socialLinks": {
+      "github": {
+        "url": "https://github.com/Ashish-Kumar-Vaish",
+        "label": "GitHub"
+      },
+      "linkedin": {
+        "url": "https://linkedin.com/in/ashishkumarvaish",
+        "label": "LinkedIn"
+      },
+      "twitter": {
+        "url": "https://x.com/AshishVaish1715",
+        "label": "Twitter"
+      },
+      "medium": {
+        "url": "https://medium.com/@ashishkumarvaish",
+        "label": "Medium"
+      }
+    }
+  },
+  "about": {
+    "bio": "I'm a passionate Software Engineer with expertise in modern web technologies. With a strong foundation in both frontend and backend development, I create scalable and user-friendly applications that solve real-world problems.",
+    "experience": [],
+    "education": [
+      {
+        "degree": "Bachelor of Technology in Information Technology",
+        "institution": "GGSIPU",
+        "year": "2023 - 2027",
+        "description": ""
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "MERN Chat App",
+      "description": "A real-time chat application built using the MERN stack (MongoDB, Express.js, React, Node.js) and Vite. This modern chat platform enables instant messaging with a clean and intuitive user interface.\n\nFeatures include real-time message updates using WebSocket technology, user authentication and secure messaging, modern UI built with React and styled components, responsive design for seamless mobile experience, backend API built with Express.js and MongoDB, and fast development environment using Vite.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express.js",
+        "WebSocket",
+        "Vite"
+      ],
+      "images": ["/projects/mern-chat-1.png", "/projects/mern-chat-2.png"],
+      "links": {
+        "github": "https://github.com/Ashish-Kumar-Vaish/MERN-Chat-App"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Web Scraper with Puppeteer",
+      "description": "A powerful full-stack web scraping tool built with Puppeteer, designed to extract dynamic event data from websites like sydney.com. It uses stealth automation to bypass bot detection and efficiently scrape JavaScript-rendered content, showcasing skills in web automation and data extraction.\n\nKey features include headless browser navigation, configurable scraping, and MongoDB data storage, along with a React frontend that presents the data in a responsive, masonry-style layout.",
+      "technologies": [
+        "JavaScript",
+        "Node.js",
+        "Puppeteer",
+        "Automation",
+        "Web Scraping",
+        "MongoDB"
+      ],
+      "images": ["/projects/web-scraper-1.png"],
+      "links": {
+        "github": "https://github.com/Ashish-Kumar-Vaish/Web-Scraper-Puppeteer"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Movie Recommendation System",
+      "description": "A content-based movie recommendation system that analyzes movie features to suggest similar films. The system processes multiple movie attributes including genres, keywords, cast, director, and crew information to provide accurate recommendations.\n\nFeatures include TF-IDF vectorization, cosine similarity matching, fuzzy title search, metadata-based recommendations, efficient data processing with pandas/numpy, model persistence with joblib.",
+      "technologies": [
+        "Python",
+        "Flask",
+        "NLP",
+        "Machine Learning",
+        "scikit-learn",
+        "NumPy",
+        "Pandas",
+        "TF-IDF"
+      ],
+      "images": [
+        "/projects/movie-recommendation-1.png",
+        "/projects/movie-recommendation-2.png"
+      ],
+      "links": {
+        "github": "https://github.com/Ashish-Kumar-Vaish/Movie-Recommendation"
+      }
+    }
+  ],
+  "tech": [
+    {
+      "name": "React.js",
+      "icon": "react"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextjs",
+      "notColored": true
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css3"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodejs"
+    },
+    {
+      "name": "Express.js",
+      "icon": "express",
+      "style": "original",
+      "notColored": true
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Java",
+      "icon": "java"
+    },
+    {
+      "name": "Redux",
+      "icon": "redux"
+    },
+    {
+      "name": "Puppeteer",
+      "icon": "puppeteer"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Pug",
+      "icon": "pug"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql",
+      "style": "plain-wordmark",
+      "notColored": true
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "NumPy",
+      "icon": "numpy"
+    },
+    {
+      "name": "Pandas",
+      "icon": "pandas"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "scikitlearn"
+    },
+    {
+      "name": "Matplotlib",
+      "icon": "matplotlib"
+    },
+    {
+      "name": "Jupyter",
+      "icon": "jupyter"
+    },
+    {
+      "name": "Flask",
+      "icon": "flask",
+      "notColored": true
+    }
+  ],
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "I'm always open to new opportunities and collaborations. Whether you have a question or just want to say hi, I'll try my best to get back to you!",
+    "email": "notarealemail@gmail.com",
+    "location": "Delhi, India",
+    "socialLinks": {
+      "github": {
+        "url": "https://github.com/Ashish-Kumar-Vaish",
+        "label": "GitHub"
+      },
+      "linkedin": {
+        "url": "https://linkedin.com/in/ashishkumarvaish",
+        "label": "LinkedIn"
+      },
+      "twitter": {
+        "url": "https://x.com/AshishVaish1715",
+        "label": "Twitter"
+      },
+      "medium": {
+        "url": "https://medium.com/@ashishkumarvaish",
+        "label": "Medium"
+      }
+    }
+  }
+}
