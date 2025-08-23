@@ -59,7 +59,10 @@
         "WebSocket",
         "Vite"
       ],
-      "images": ["/projects/mern-chat-1.png", "/projects/mern-chat-2.png"],
+      "images": [
+        "/Portfolio/projects/mern-chat-1.png",
+        "/Portfolio/projects/mern-chat-2.png"
+      ],
       "links": {
         "github": "https://github.com/Ashish-Kumar-Vaish/MERN-Chat-App"
       }
@@ -76,7 +79,7 @@
         "Web Scraping",
         "MongoDB"
       ],
-      "images": ["/projects/web-scraper-1.png"],
+      "images": ["/Portfolio/projects/web-scraper-1.png"],
       "links": {
         "github": "https://github.com/Ashish-Kumar-Vaish/Web-Scraper-Puppeteer"
       }
@@ -96,8 +99,8 @@
         "TF-IDF"
       ],
       "images": [
-        "/projects/movie-recommendation-1.png",
-        "/projects/movie-recommendation-2.png"
+        "/Portfolio/projects/movie-recommendation-1.png",
+        "/Portfolio/projects/movie-recommendation-2.png"
       ],
       "links": {
         "github": "https://github.com/Ashish-Kumar-Vaish/Movie-Recommendation"
