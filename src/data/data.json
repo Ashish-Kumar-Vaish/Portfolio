@@ -50,18 +50,20 @@
     {
       "id": 1,
       "title": "MERN Chat App",
-      "description": "A real-time chat application built using the MERN stack (MongoDB, Express.js, React, Node.js) and Vite. This modern chat platform enables instant messaging with a clean and intuitive user interface.\n\nFeatures include real-time message updates using WebSocket technology, user authentication and secure messaging, modern UI built with React and styled components, responsive design for seamless mobile experience, backend API built with Express.js and MongoDB, and fast development environment using Vite.",
+      "description": "A real-time chat application built with the MERN stack and Socket.io, supporting both multi-room and one-to-one messaging. The platform provides secure user authentication using JWTs and protected routes, ensuring a safe and reliable chat experience.\n\nThe system features MongoDB schemas for users, rooms, and messages with persistent chat history and media sharing via Cloudinary. The responsive React frontend includes user profiles, friend management, and chat room discovery with search functionality, with Redux Toolkit managing shared application state efficiently.",
       "technologies": [
         "React",
         "Node.js",
         "MongoDB",
         "Express.js",
-        "WebSocket",
-        "Vite"
+        "Redux",
+        "Socket.io"
       ],
       "images": [
         "/Portfolio/projects/mern-chat-1.png",
-        "/Portfolio/projects/mern-chat-2.png"
+        "/Portfolio/projects/mern-chat-2.png",
+        "/Portfolio/projects/mern-chat-3.png",
+        "/Portfolio/projects/mern-chat-4.png"
       ],
       "links": {
         "github": "https://github.com/Ashish-Kumar-Vaish/MERN-Chat-App"
@@ -69,25 +71,31 @@
     },
     {
       "id": 2,
-      "title": "Web Scraper with Puppeteer",
-      "description": "A powerful full-stack web scraping tool built with Puppeteer, designed to extract dynamic event data from websites like sydney.com. It uses stealth automation to bypass bot detection and efficiently scrape JavaScript-rendered content, showcasing skills in web automation and data extraction.\n\nKey features include headless browser navigation, configurable scraping, and MongoDB data storage, along with a React frontend that presents the data in a responsive, masonry-style layout.",
+      "title": "ShopAhora - E-commerce App",
+      "description": "A full-stack e-commerce platform developed using Next.js and TypeScript, featuring a type-safe PostgreSQL backend via Prisma ORM. The system models relational entities including products, orders, users, and carts, with Clerk authentication for secure user management.\n\nThe application supports end-to-end shopping workflows including product search, filters, cart management, checkout, and order tracking. It also includes a role-based admin dashboard for managing products and orders, with optimized performance using server-side rendering, database-level indexing, and Cloudinary integration for efficient image storage.",
       "technologies": [
-        "JavaScript",
-        "Node.js",
-        "Puppeteer",
-        "Automation",
-        "Web Scraping",
-        "MongoDB"
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Prisma",
+        "Tailwind CSS"
       ],
-      "images": ["/Portfolio/projects/web-scraper-1.png"],
+      "images": [
+        "/Portfolio/projects/shopahora-1.png",
+        "/Portfolio/projects/shopahora-2.png",
+        "/Portfolio/projects/shopahora-3.png",
+        "/Portfolio/projects/shopahora-4.png",
+        "/Portfolio/projects/shopahora-5.png",
+        "/Portfolio/projects/shopahora-6.png"
+      ],
       "links": {
-        "github": "https://github.com/Ashish-Kumar-Vaish/Web-Scraper-Puppeteer"
+        "github": "https://github.com/Ashish-Kumar-Vaish/shopahora"
       }
     },
     {
       "id": 3,
       "title": "Movie Recommendation System",
-      "description": "A content-based movie recommendation system that analyzes movie features to suggest similar films. The system processes multiple movie attributes including genres, keywords, cast, director, and crew information to provide accurate recommendations.\n\nFeatures include TF-IDF vectorization, cosine similarity matching, fuzzy title search, metadata-based recommendations, efficient data processing with pandas/numpy, model persistence with joblib.",
+      "description": "A content-based movie recommendation system that analyzes movie attributes such as genres, cast, crew, and keywords to provide personalized film suggestions. Built using TF-IDF vectorization and cosine similarity, the system ensures accurate recommendations across a dataset of 4,800+ movies.\n\nData cleaning and feature engineering are handled using Pandas, while a Flask REST API delivers recommendations with search and progressive 'Load More' functionality. The design emphasizes both relevance and user experience, providing a fast, responsive, and interactive platform for movie discovery.",
       "technologies": [
         "Python",
         "Flask",
@@ -95,8 +103,7 @@
         "Machine Learning",
         "scikit-learn",
         "NumPy",
-        "Pandas",
-        "TF-IDF"
+        "Pandas"
       ],
       "images": [
         "/Portfolio/projects/movie-recommendation-1.png",
@@ -148,8 +155,17 @@
       "icon": "mongodb"
     },
     {
+      "name": "Socket.io",
+      "icon": "socketio",
+      "notColored": true
+    },
+    {
       "name": "PostgreSQL",
       "icon": "postgresql"
+    },
+    {
+      "name": "Prisma",
+      "icon": "prisma"
     },
     {
       "name": "Git",
@@ -160,16 +176,12 @@
       "icon": "cplusplus"
     },
     {
-      "name": "Java",
-      "icon": "java"
-    },
-    {
       "name": "Redux",
       "icon": "redux"
     },
     {
-      "name": "Puppeteer",
-      "icon": "puppeteer"
+      "name": "Redis",
+      "icon": "redis"
     },
     {
       "name": "Tailwind CSS",
@@ -218,7 +230,7 @@
   "contact": {
     "title": "Get in Touch",
     "subtitle": "I'm always open to new opportunities and collaborations. Whether you have a question or just want to say hi, I'll try my best to get back to you!",
-    "email": "notarealemail@gmail.com",
+    "email": "ashishkvaish1715@gmail.com",
     "location": "Delhi, India",
     "socialLinks": {
       "github": {
