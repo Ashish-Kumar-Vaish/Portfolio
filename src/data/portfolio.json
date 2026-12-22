@@ -1,0 +1,340 @@
+{
+  "hero": {
+    "name": "Ashish Kumar Vaish",
+    "title": "Software Engineer",
+    "subtitle": "Backend-Focused Full-Stack Developer. Always learning and building cool things.",
+    "location": "Delhi, India",
+    "availability": "Available for work",
+    "cta": [
+      {
+        "text": "Work",
+        "link": "projects"
+      },
+      {
+        "text": "Contact",
+        "link": "contact"
+      }
+    ]
+  },
+  "about": {
+    "bio": "Full-stack engineer focused on clean interfaces, solid APIs, and performance.",
+    "focus": "Backend & Full-stack",
+    "experience": [
+      {
+        "role": "Software Engineering Intern",
+        "company": "eMudhra",
+        "period": "June 2026 - July 2026",
+        "description": "Built a banking platform with Spring Boot and React: 34 API endpoints, JWT auth with TOTP MFA, an AES encryption microservice, and PDF/Excel reporting."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Technology in Information Technology",
+        "institution": "GGSIPU",
+        "year": "2023 - 2027"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "Cowrite",
+      "category": "Realtime collaboration",
+      "description": "Real-time collaborative document editor with live cursors, role-based access control, version history, comments, PDF/DOCX export, and AI writing assistance.\n\nPowered by Yjs CRDT sync over Hocuspocus WebSockets, with PostgreSQL persistence and Redis session coordination, backed by a 209-test suite.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tiptap",
+        "Yjs",
+        "Hocuspocus",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Prisma",
+        "Docker"
+      ],
+      "images": [
+        "projects/cowrite-3.png",
+        "projects/cowrite-1.png",
+        "projects/cowrite-2.png",
+        "projects/cowrite-4.png"
+      ],
+      "links": {
+        "github": "https://github.com/Ashish-Kumar-Vaish/Cowrite",
+        "live": "https://cowritebyashish.vercel.app"
+      }
+    },
+    {
+      "id": 2,
+      "title": "ShopAhora E-commerce",
+      "category": "E-commerce",
+      "description": "Full-stack storefront with search, filters, cart, checkout, order tracking, and an admin dashboard. Built with Next.js, PostgreSQL, Prisma, Clerk, and Cloudinary.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Prisma",
+        "Tailwind CSS",
+        "Clerk",
+        "Shadcn UI"
+      ],
+      "images": [
+        "projects/shopahora-1.png",
+        "projects/shopahora-2.png",
+        "projects/shopahora-3.png",
+        "projects/shopahora-4.png",
+        "projects/shopahora-5.png",
+        "projects/shopahora-6.png"
+      ],
+      "links": {
+        "github": "https://github.com/Ashish-Kumar-Vaish/shopahora"
+      }
+    },
+    {
+      "id": 3,
+      "title": "C Pixel Graphics",
+      "category": "Graphics & systems",
+      "description": "Minimal 320x200 software framebuffer engine written in C and SDL3 with a 60fps loop and CMake auto-discovery that registers every effect dropped into effects/ automatically.\n\nIncludes animated plasma, Doom fire, and starfield effects rendered directly to raw pixels.",
+      "technologies": ["C", "SDL3", "CMake"],
+      "images": [
+        "projects/c-pixel-graphics-2.gif",
+        "projects/c-pixel-graphics-1.gif",
+        "projects/c-pixel-graphics-3.gif"
+      ],
+      "links": {
+        "github": "https://github.com/Ashish-Kumar-Vaish/c-pixel-graphics"
+      }
+    },
+    {
+      "id": 4,
+      "title": "MERN Chat App",
+      "category": "Realtime messaging",
+      "description": "Realtime chat with rooms, direct messages, media sharing, and JWT auth. Built on the MERN stack with Socket.io and Cloudinary.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express.js",
+        "Redux",
+        "Socket.io"
+      ],
+      "images": [
+        "projects/mern-chat-4.png",
+        "projects/mern-chat-1.png",
+        "projects/mern-chat-2.png",
+        "projects/mern-chat-3.png"
+      ],
+      "links": {
+        "github": "https://github.com/Ashish-Kumar-Vaish/MERN-Chat-App"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Movie Recommendation",
+      "category": "Machine learning",
+      "description": "Content-based film recommender using TF-IDF and cosine similarity across 4,800+ movies. Flask API with fast, progressive search and dark/light mode.",
+      "technologies": [
+        "Python",
+        "Flask",
+        "NLP",
+        "Machine Learning",
+        "scikit-learn",
+        "NumPy",
+        "Pandas"
+      ],
+      "images": [
+        "projects/movie-recommendation-1.png",
+        "projects/movie-recommendation-2.png"
+      ],
+      "links": {
+        "github": "https://github.com/Ashish-Kumar-Vaish/Movie-Recommendation"
+      }
+    }
+  ],
+  "tech": [
+    {
+      "name": "JavaScript",
+      "icon": "javascript",
+      "category": "languages"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript",
+      "category": "languages"
+    },
+    {
+      "name": "Python",
+      "icon": "python",
+      "category": "languages"
+    },
+    {
+      "name": "Java",
+      "icon": "java",
+      "category": "languages"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus",
+      "category": "languages"
+    },
+    {
+      "name": "C",
+      "icon": "c",
+      "category": "languages"
+    },
+    {
+      "name": "React.js",
+      "icon": "react",
+      "category": "frontend"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextjs",
+      "category": "frontend"
+    },
+    {
+      "name": "Redux",
+      "icon": "redux",
+      "category": "frontend"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "tailwindcss",
+      "category": "frontend"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5",
+      "category": "frontend"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css3",
+      "category": "frontend"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodejs",
+      "category": "backend"
+    },
+    {
+      "name": "Express.js",
+      "icon": "express",
+      "style": "original",
+      "category": "backend"
+    },
+    {
+      "name": "Spring Boot",
+      "icon": "spring",
+      "category": "backend"
+    },
+    {
+      "name": "Socket.io",
+      "icon": "socketio",
+      "category": "backend"
+    },
+    {
+      "name": "Flask",
+      "icon": "flask",
+      "category": "backend"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql",
+      "category": "databases"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb",
+      "category": "databases"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql",
+      "category": "databases"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis",
+      "category": "databases"
+    },
+    {
+      "name": "Prisma",
+      "icon": "prisma",
+      "category": "databases"
+    },
+    {
+      "name": "Mongoose",
+      "icon": "mongoose",
+      "style": "original",
+      "category": "databases"
+    },
+    {
+      "name": "NumPy",
+      "icon": "numpy",
+      "category": "data"
+    },
+    {
+      "name": "Pandas",
+      "icon": "pandas",
+      "category": "data"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "scikitlearn",
+      "category": "data"
+    },
+    {
+      "name": "Matplotlib",
+      "icon": "matplotlib",
+      "category": "data"
+    },
+    {
+      "name": "Jupyter",
+      "icon": "jupyter",
+      "category": "data"
+    },
+    {
+      "name": "Git",
+      "icon": "git",
+      "category": "tools"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker",
+      "category": "tools"
+    },
+    {
+      "name": "Postman",
+      "icon": "postman",
+      "category": "tools"
+    },
+    {
+      "name": "CMake",
+      "icon": "cmake",
+      "category": "tools"
+    }
+  ],
+  "contact": {
+    "subtitle": "Building something interesting? Let's talk.",
+    "email": "ashishkvaish1715@gmail.com",
+    "socialLinks": {
+      "github": {
+        "url": "https://github.com/Ashish-Kumar-Vaish",
+        "label": "GitHub"
+      },
+      "linkedin": {
+        "url": "https://linkedin.com/in/ashishkumarvaish",
+        "label": "LinkedIn"
+      },
+      "twitter": {
+        "url": "https://x.com/AshishVaish1715",
+        "label": "Twitter"
+      },
+      "medium": {
+        "url": "https://medium.com/@ashishkumarvaish",
+        "label": "Medium"
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Portfolio
 
-This is a portfolio website built with React and Vite. It showcases my skills, experience, and projects. The website is responsive and optimized for mobile devices.
+An editorial portfolio built with React, Vite, and Tailwind CSS. It showcases my skills, experience, and projects. The website is responsive and optimized for mobile devices.
 
 ## Live Demo
 
@@ -8,43 +8,58 @@ You can visit the live demo [here](https://Ashish-Kumar-Vaish.github.io/Portfoli
 
 ## Features
 
-- Responsive design for mobile and desktop
-- Lazy loading for images
-- Customizable colors and gradients
-- Customizable typography
-- Customizable social links
-- Customizable hero, about, projects, tech stack, and contact sections
+- Minimal index layout with a large, cursor-reactive hero wordmark
+- Borderless fixed side navigation on desktop and floating controls on mobile
+- Wavy hover text, persistent active-navigation motion, and a blue-gray / cobalt palette
+- Ledger-style project list with quiet borders and hover thumbnails
+- Full-screen case-study view with gallery, thumbnails, keyboard controls, and focus management
+- Full-screen mobile menu with focus trap and scroll lock
+- Direct email link and handwritten social links
+- Scroll reveals and reduced-motion support
 
 ## Customization
 
-You can customize the website by modifying the `src/data/data.json` file. The available sections and their properties are as follows:
+Edit `src/data/portfolio.json` to update the site content.
 
-### Hero Section
+### Hero
 
-- `name`: The name of the person.
-- `title`: The title of the person.
-- `subtitle`: The subtitle of the person.
-- `cta`: An array of objects representing the CTA (Call to Action) buttons. Each object should have a `text` property for the button text and a `link` property for the link URL.
-- `socialLinks`: An object representing the social links. The object should have keys for the social platforms and values for the corresponding URLs.
+- `name`, `title`, `subtitle`
+- `location`, `availability`
+- `cta`: array of `{ text, link }` links
 
-### About Section
+### About
 
-- `bio`: The biography of the person.
-- `experience`: An array of objects representing the person's experience. Each object should have properties for `title`, `period`, `company`, and `description`.
-- `education`: An array of objects representing the person's education. Each object should have properties for `degree`, `year`, `institution`, and `description`.
+- `bio`, `focus`
+- `experience`: array of `{ role, company, period, description }`
+- `education`: array of `{ degree, institution, year }`
 
-### Projects Section
+### Projects
 
-- `projects`: An array of objects representing the projects. Each object should have properties for `id`, `title`, `description`, `technologies`, `images`, and `links`.
+Each project supports:
 
-### Tech Stack Section
+- `id`, `title`, `category`, `description`
+- `technologies`: array of technology names
+- `images`: array of image paths under `public/` (e.g. `projects/example.png`)
+- `links.github` and optional `links.live`
 
-- `tech`: An array of objects representing the technologies. Each object should have properties for `name`, `icon`, and `style`.
+### Tech stack
 
-### Contact Section
+- `tech`: array of `{ name, icon, category }` (plus optional `style`, `notColored`), where `category` is one of `languages`, `frontend`, `backend`, `databases`, `data` or `tools`
 
-- `title`: The title of the contact section.
-- `subtitle`: The subtitle of the contact section.
-- `email`: The email address of the contact section.
-- `location`: The location of the contact section.
-- `socialLinks`: An object representing the social links. The object should have keys for the social platforms and values for the corresponding URLs.
+### Contact
+
+- `subtitle` (split on `?` for bold + script emphasis), `email`
+- `socialLinks`: map of social profiles
+
+## Scripts
+
+```bash
+npm install       # install dependencies
+npm run dev       # start the local dev server
+npm run lint      # lint the project
+npm run format    # format with Prettier
+npm run format:check # check formatting
+npm run build     # create a production build
+npm run preview   # preview the production build
+npm run deploy    # publish dist to GitHub Pages
+```
